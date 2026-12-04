@@ -144,6 +144,17 @@ const newShortPosts = [
         postedAt: null, postUrl: null, result48h: null,
         nextAction: "承認されたらThreadsに即投稿（Threadsにスケジュール機能はない）。48時間後に判定する。",
         intent: "セラピストがAIに任せたい作業を聞き出す。返信はKinapseの機能ニーズ調査になる。"
+    },
+    {
+        id: 7, category: "Threads短文候補",
+        title: "チーターより速く走るために車を作った",
+        persona: "日本の理学療法士（整形外科・20代）およびPT学生。AIに関心があり、海外キャリアも意識している。",
+        content: "チーターより速く走るために、\n足を鍛えるんじゃなくて\n車を作った。\n鳥より高く飛ぶために、\nジャンプ力を磨くんじゃなくて\n飛行機を作った。\n頭を使う代わりに、\nAIを作った。",
+        status: "draft", pillar: "ai-daily", hookType: "メタファー", account: "personal",
+        source: "2026-12-03 Itoiの音声メモ（Museとの検討）",
+        postedAt: null, postUrl: null, result48h: null,
+        nextAction: "承認されたらThreadsに即投稿（Threadsにスケジュール機能はない）。48時間後に判定する。",
+        intent: "車・飛行機のメタファーでAIを語る。結論は書かず、読者に考えさせる。"
     }
 ];
 
