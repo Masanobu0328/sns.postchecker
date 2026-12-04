@@ -702,7 +702,7 @@ const revisedCandidates = [
     }
 ];
 
-// 2026-12-04 今後の投稿アイデア（3本、未承認・未投稿）
+// 2026-12-04〜05 今後の投稿アイデア（4本、未承認・未投稿）
 const futurePostIdeas = [
     {
         id: 1, category: "今後の投稿アイデア",
@@ -736,6 +736,17 @@ const futurePostIdeas = [
         postedAt: null, postUrl: null, result48h: null,
         nextAction: "文言を決めてから承認。承認されたらThreadsに即投稿（Threadsにスケジュール機能はない）。48時間後に判定する.",
         intent: "AIの理解に追いついていない人向けに、AIの種類を紹介する。通常チャット、Codingチャット、VM活用したクラウドエージェントの3つ。文言は未定。"
+    },
+    {
+        id: 4, category: "今後の投稿アイデア",
+        title: "現場でのAI導入の実例を集める",
+        persona: '日本の理学療法士（整形外科・20代）およびPT学生。AIに関心があり、海外キャリアも意識している。',
+        content: "実際に現場でAIが導入された方、どういう風に導入されましたか？",
+        status: "draft", pillar: "ai-daily", hookType: "質問", account: "personal",
+        source: "2026-12-05 Itoiの音声メモ（Museとの検討）",
+        postedAt: null, postUrl: null, result48h: null,
+        nextAction: "文言を決めてから承認。承認されたらThreadsに即投稿（Threadsにスケジュール機能はない）。48時間後に判定する.",
+        intent: "現場でAIが導入された方の実例を集める投稿。どうやって導入されたかを聞く。昨日の医療介護×AIの投稿（2026-12-04）の流れ。文言は未定。"
     }
 ];
 
