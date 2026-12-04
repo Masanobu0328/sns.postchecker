@@ -702,6 +702,32 @@ const revisedCandidates = [
     }
 ];
 
+// 2026-12-04 今後の投稿アイデア（2本、未承認・未投稿）
+const futurePostIdeas = [
+    {
+        id: 1, category: "今後の投稿アイデア",
+        title: "日本は介護先進国である",
+        persona: '日本の理学療法士（整形外科・20代）およびPT学生。AIに関心があり、海外キャリアも意識している。',
+        content: "日本は介護先進国である。",
+        status: "draft", pillar: "building-kinapse", hookType: "主張", account: "personal",
+        source: "2026-12-04 Itoiの音声メモ（Museとの検討）",
+        postedAt: null, postUrl: null, result48h: null,
+        nextAction: "文言を決めてから承認。承認されたらThreadsに即投稿（Threadsにスケジュール機能はない）。48時間後に判定する.",
+        intent: "日本が介護の先進国であるという説。PT・介護の現場の視点から。文言は未定。"
+    },
+    {
+        id: 2, category: "今後の投稿アイデア",
+        title: "日本にとってAIはめちゃめちゃ後押しになる",
+        persona: '日本の理学療法士（整形外科・20代）およびPT学生。AIに関心があり、海外キャリアも意識している。',
+        content: "日本にとってAIは、めちゃめちゃ後押しになるものだと思う。少子化とか、働く世代が少なくなっているとか、働き方とか。",
+        status: "draft", pillar: "ai-daily", hookType: "主張", account: "personal",
+        source: "2026-12-04 Itoiの音声メモ（Museとの検討）",
+        postedAt: null, postUrl: null, result48h: null,
+        nextAction: "文言を決めてから承認。承認されたらThreadsに即投稿（Threadsにスケジュール機能はない）。48時間後に判定する.",
+        intent: "AIが日本の少子化・働く世代の減少・働き方を後押しするという説。文言は未定。"
+    }
+];
+
 // 新カテゴリーの表示情報（data.js の categoryInfo に無ければ app.js が補う）
 const newCategoryInfo = {
     "Threads短文候補": { color: "var(--gradient-1)", icon: "", slug: "threads-short" },
