@@ -702,7 +702,7 @@ const revisedCandidates = [
     }
 ];
 
-// 2026-12-04 今後の投稿アイデア（2本、未承認・未投稿）
+// 2026-12-04 今後の投稿アイデア（3本、未承認・未投稿）
 const futurePostIdeas = [
     {
         id: 1, category: "今後の投稿アイデア",
@@ -725,6 +725,17 @@ const futurePostIdeas = [
         postedAt: null, postUrl: null, result48h: null,
         nextAction: "文言を決めてから承認。承認されたらThreadsに即投稿（Threadsにスケジュール機能はない）。48時間後に判定する.",
         intent: "AIが日本の少子化・働く世代の減少・働き方を後押しするという説。文言は未定。"
+    },
+    {
+        id: 3, category: "今後の投稿アイデア",
+        title: "AIの種類（通常チャット・Codingチャット・クラウドエージェント）",
+        persona: '日本の理学療法士（整形外科・20代）およびPT学生。AIに関心があり、海外キャリアも意識している。',
+        content: "AIの種類：通常チャット、Codingチャット、VM活用したクラウドエージェント。",
+        status: "draft", pillar: "ai-daily", hookType: "解説", account: "personal",
+        source: "2026-12-04 Itoiの音声メモ（Museとの検討）",
+        postedAt: null, postUrl: null, result48h: null,
+        nextAction: "文言を決めてから承認。承認されたらThreadsに即投稿（Threadsにスケジュール機能はない）。48時間後に判定する.",
+        intent: "AIの理解に追いついていない人向けに、AIの種類を紹介する。通常チャット、Codingチャット、VM活用したクラウドエージェントの3つ。文言は未定。"
     }
 ];
 
